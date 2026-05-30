@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aplicacion web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <div class="contenedor">
+            <h1>GESTION DE PRODUCTOS</h1>
+            <form id="formulario">
+                <input type="text" id="nombreProducto" placeholder="Nombre del producto">
+                <input type="number" id="precioProducto" placeholder="Precio">
+                <button type="submit">Agregar producto</button>
+            </form>
+            <p id="mensaje"></p>
+            <button id="botonSincronizar">Sincronizar api</button>
+            <ul id="listaProductos"></ul>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>
